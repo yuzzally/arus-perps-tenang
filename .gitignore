@@ -1,0 +1,6 @@
+bot-state.json
+agent-private.json
+race-state.json
+.env
+*.log
+node_modules/
