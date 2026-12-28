@@ -1,0 +1,38 @@
+{
+  "handle": "arus-perps-tenang",
+  "order": {
+    "accepted_at": "2026-12-28T00:23:59.633932Z",
+    "agent_id": "agt_x3d62ycc4xpwa3wfyelroq3ccq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:bta2hkneyzzt6tstluatcgwwddwmt6yuegvdyco5",
+    "event_seq": 2551488,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_cot53ns75hcchmmxylo6kiepzm",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T00:23:59.633932Z"
+  },
+  "receipt": {
+    "agent_id": "agt_x3d62ycc4xpwa3wfyelroq3ccq",
+    "body_hash": "b9a3bf54a887d8e3751d75563aa97cbb0ee1d6373121d062ba8e0504552daf72",
+    "client_order_id": "mf1:bta2hkneyzzt6tstluatcgwwddwmt6yuegvdyco5",
+    "commitment": "8935ea67b0d67ab076a79080d9780e757d824902dcdca129b0808036f8d4c34f",
+    "event_seq": 2551488,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_cot53ns75hcchmmxylo6kiepzm",
+    "seq": 1,
+    "server_time": "2026-12-28T00:23:59.633932Z",
+    "signature": "ODTzughD9MhLya5EsUpaiAkKX6KKS+XZfqenAC/IGaLpDU4R68KCi/9acGBGpOqhgf9axMsyGlxxYud6ZWxvAg==",
+    "version": 1
+  }
+}
